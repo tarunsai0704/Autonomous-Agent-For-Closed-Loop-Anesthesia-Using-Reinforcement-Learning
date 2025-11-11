@@ -22,7 +22,6 @@ A **Soft Actor-Critic (SAC)** agent was trained using [Stable-Baselines3](https:
 
 The final trained agent (the "best model" saved after 250,000 timesteps) learned a sophisticated and clinically-relevant "bolus-maintenance" strategy. It successfully brings the patient's effect-site concentration ($C_e$) to the target and holds it stable, prioritizing patient safety and smooth control.
 
-![Final SAC Agent Performance](sac_anesthesia_results.png)
 
 #### **Performance Metrics**
 
